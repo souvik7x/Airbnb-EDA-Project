@@ -1,0 +1,11 @@
+location,room_type,price,reviews,availability
+Manhattan,Entire home,250,120,200
+Brooklyn,Private room,110,85,150
+Queens,Shared room,70,40,180
+Bronx,Private room,90,55,220
+Staten Island,Entire home,130,30,300
+Manhattan,Shared room,60,22,365
+Brooklyn,Entire home,200,100,180
+Queens,Private room,80,75,200
+Manhattan,Private room,150,95,250
+Brooklyn,Shared room,65,35,330
